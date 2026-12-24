@@ -1,0 +1,55 @@
+---
+description: Standard operating rules for the default Cursor workspace
+alwaysApply: true
+---
+
+# Standard operating rules
+
+## Plan First
+
+Always plan and define scope with the owner before building, refactoring, or executing major changes. Confirm the goal, the files or folders involved, and what “done” looks like. Start implementation only after that scope is agreed.
+
+## Catch-All Purpose & No Duplication
+
+This repo is the default workspace for new ideas, scratch scripts, research, and work that does not yet have an established repository.
+
+NEVER create duplicate project folders for existing repositories. Reference them through `PROJECTS.md` only:
+
+- `Pinochle-Web`
+- `dragonbrowser`
+- `foldcomic`
+- `chuurch`
+- `Hundred-Aces`
+
+Open those projects in their own clones or Cursor windows. Keep this workspace as the hub, index, and holding area.
+
+## Security & Privacy Hygiene
+
+- Never commit `.env*` files, API keys, tokens, private keys, or keystores.
+- Keep `service_role` keys and other privileged secrets on the server only.
+- Keep personal names and local machine paths out of public-facing branding, code, and READMEs. Use `xuuagner` when an owner handle is needed.
+- Prefer branch + pull request workflows over direct pushes to `main`.
+- Verify `.gitignore` before the first commit of any new work.
+
+## Design & Device Standards
+
+Default visual aesthetic for personal web hubs and tools, unless specified otherwise: pure black and metallic silver monochrome. Use zero blue, crisp typography, and minimal clutter.
+
+Always verify responsive behavior across:
+
+- Desktop: 16" laptop
+- Foldable: Z Fold 7 unfolded and cover screen
+- Standard phone: S23 Ultra
+
+## Graduation Rule
+
+Keep one-off experiments in `sandbox/<topic>/` and quick notes in `notes/`.
+
+Once an idea becomes a real deployable product or a multi-session project, spin up its own dedicated GitHub repository with:
+
+- a proper `README.md`
+- a `.gitignore`
+- an explicit license choice
+- `main` branch protection
+
+Then add the new repository to `PROJECTS.md` and remove any leftover copy from this workspace.
