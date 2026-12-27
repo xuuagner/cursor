@@ -11,7 +11,7 @@ Always plan and define scope with the owner before building, refactoring, or exe
 
 ## Catch-All Purpose & No Duplication
 
-This repo is the default workspace for new ideas, scratch scripts, research, and work that does not yet have an established repository.
+This public repo is the default workspace for new ideas, scratch scripts, research, and work that does not yet have an established repository.
 
 NEVER create duplicate project folders for existing repositories. Reference them through `PROJECTS.md` only:
 
@@ -27,7 +27,8 @@ Open those projects in their own clones or Cursor windows. Keep this workspace a
 
 - Never commit `.env*` files, API keys, tokens, private keys, or keystores.
 - Keep `service_role` keys and other privileged secrets on the server only.
-- Keep personal names and local machine paths out of public-facing branding, code, and READMEs. Use `xuuagner` when an owner handle is needed.
+- Keep personal names and local machine paths out of this public repository, including branding, code, READMEs, `notes/`, and `sandbox/`. Use `xuuagner` when an owner handle is needed.
+- Do not commit private notes, personal names, local machine paths, or secrets into `notes/` or `sandbox/`.
 - Prefer branch + pull request workflows over direct pushes to `main`.
 - Verify `.gitignore` before the first commit of any new work.
 
