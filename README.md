@@ -1,6 +1,8 @@
 # cursor
 
-Private default Cursor workspace and catch-all hub for `xuuagner`. Use this repository for new ideas, scratch scripts, research, and work that does not yet have its own dedicated repository or project folder.
+Public default Cursor workspace and catch-all hub for `xuuagner`. Use this repository for new ideas, scratch scripts, research, and work that does not yet have its own dedicated repository or project folder.
+
+This repository is public. Do not commit private notes, personal names, local machine paths, or secrets into `notes/` or `sandbox/`.
 
 Established projects stay in their own repositories. See [`PROJECTS.md`](PROJECTS.md) for the index. Do not copy those projects into this workspace.
 

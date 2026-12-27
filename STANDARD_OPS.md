@@ -1,6 +1,8 @@
 # Standard Operating Procedures
 
-This file is the plain-English operating guide for the `xuuagner/cursor` workspace. Cursor agents also follow [`.cursor/rules/standard-ops.mdc`](.cursor/rules/standard-ops.mdc). Active work that already has its own repository is indexed in [`PROJECTS.md`](PROJECTS.md).
+This file is the plain-English operating guide for the public `xuuagner/cursor` workspace. Cursor agents also follow [`.cursor/rules/standard-ops.mdc`](.cursor/rules/standard-ops.mdc). Active work that already has its own repository is indexed in [`PROJECTS.md`](PROJECTS.md).
+
+This hub is public. Do not commit private notes, personal names, local machine paths, or secrets into `notes/` or `sandbox/`.
 
 ## Default workspace across devices
 
@@ -29,6 +31,7 @@ Rules:
 
 - Put each experiment in `sandbox/<topic>/`.
 - Put each short note in `notes/`.
+- Do not commit private notes, personal names, local machine paths, or secrets into `notes/` or `sandbox/`.
 - Do not create folders here that duplicate `Pinochle-Web`, `dragonbrowser`, `foldcomic`, `chuurch`, or `Hundred-Aces`.
 - After graduation, add the new repository to [`PROJECTS.md`](PROJECTS.md) and remove the leftover sandbox copy.
 
@@ -50,5 +53,5 @@ Use this list when work graduates out of this hub.
 - Never commit `.env*` files, API keys, tokens, private keys, or keystores.
 - Keep `service_role` keys and other privileged credentials server-only. Browser and mobile clients may use public anon keys only.
 - Verify `.gitignore` before the first commit. The baseline in this repository already ignores `.env`, `.env.*` (except `.env.example`), `*.pem`, `*.key`, `*.jks`, `*.keystore`, and `key.properties`.
-- Keep personal names and local machine paths out of public-facing branding, code, and READMEs.
+- Keep personal names and local machine paths out of this public repository, including branding, code, READMEs, `notes/`, and `sandbox/`.
 - If a secret is committed by mistake, rotate it immediately and remove it from Git history before sharing the repository.
